@@ -37,7 +37,7 @@
     "<html><body> Content </body></html>".strip_byac customRange
     => "htmlbody Content bodyhtml"
 
-== Object::String.new("").strip_first_seq() or "".strip_first_seq ==
+== MightyString::HTML.strip_first_seq() ==
     MightyString::HTML.strip_first_seq "APPLES n APPLES ARE Yummy!", "APPLES", {"APPLES" => "COWS"}
     => "COWS n APPLES ARE Yummy!"
 
