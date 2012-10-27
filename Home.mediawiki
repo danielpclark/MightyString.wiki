@@ -1,3 +1,6 @@
+'''Installation'''
+    gem install mightystring
+
 '''Usage Cases'''
 <blockquote>[[Usage-Cases|MightyString/wiki/Usage-Cases]]</blockquote>
 
