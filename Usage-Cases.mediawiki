@@ -1,25 +1,25 @@
-== Object::String.new('').at or ''.at ==
+== Object::String.new(' ').at or ' '.at ==
     "abc".at 0
     => "a"
 
     "0123456789".at -1
     => "9"
 
-== Object::String.new('').del or ''.del ==
+== Object::String.new(' ').del or ' '.del ==
     "abc".del 1
     => "ac"
 
     "0123456789".del 0..2
     => "3456789"
 
-== Object::String.new('').index_all or ''.index_all ==
+== Object::String.new(' ').index_all or ' '.index_all ==
     "012324507654301243".index_all 0 
     => [0,7,13]
 
     "the apple is the best fruit in the world".index_all "the"
     => [0, 13, 31]
 
-== Object::String.new('').match_pci or ''.match_pci ==
+== Object::String.new(' ').match_pci or ' '.match_pci ==
     "<TD>".match_pci "td"
     => true
 
@@ -29,7 +29,7 @@
     "Principle".match_pci "rINCi"
     => true
 
-== Object::String.new('').strip_byac or ''.strip_byac ==
+== Object::String.new(' ').strip_byac or ' '.strip_byac ==
     "qa2ws3ed4rf5tg6yh7uj8ik9ol".strip_byac Range.new( "0", "9" ).to_a 
     => "23456789"
 
