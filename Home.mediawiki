@@ -1,5 +1,5 @@
 '''Usage Cases'''
-<blockquote>[[wiki/Usage-Cases|MightyString/wiki/Usage-Cases]]</blockquote>
+<blockquote>[[Usage-Cases|MightyString/wiki/Usage-Cases]]</blockquote>
 
 ==MightyString==
 by Daniel P. Clark
@@ -18,6 +18,6 @@ Description: Add Array functionality to Strings and other tools for Strings: Mat
 * MightyString::HTML.strip_html provides a more ideal HTML to ASCII formatting output.  This is an advanced block "filtering" module.  It works very well with, currently, extremely rare cases that fall through it's fingers.  Regardless it's beautiful, and will strive to be more so.
 
 ===Advanced detail.===
-* [[wiki/Usage-Cases|MightyString/wiki/Usage-Cases]]
+* [[Usage-Cases|MightyString/wiki/Usage-Cases]]
 
 Follow this project and contribute via github http://www.github.com/danielpclark/mightystring
