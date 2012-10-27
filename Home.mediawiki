@@ -18,7 +18,7 @@ Description: Add Array functionality to Strings and other tools for Strings: Mat
 * I believe code should be beautiful, simple, and well rounded.  No animals were harmed in ... err I mean no regex was used in the making of this library.
 
 ===Some tools to consider here.===
-* MightyString::HTML.strip_html provides a more ideal HTML to ASCII formatting output.  This is an advanced block "filtering" module.  It works very well with, currently, extremely rare cases that fall through it's fingers.  Regardless it's beautiful, and will strive to be more so.
+* MightyString::HTML.strip_html provides a more ideal HTML to ASCII formatting output.  This is an advanced block "filtering" module.  It works very well with (currently) extremely rare cases that fall through it's fingers.  Regardless it's beautiful, and will strive to be more so.
 
 ===Advanced detail.===
 * [[Usage-Cases|MightyString/wiki/Usage-Cases]]
